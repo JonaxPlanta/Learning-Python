@@ -57,7 +57,7 @@ There is the dependencies to ensure the correct running of the code:
    1. Clone the repository in terminal
    
       ```
-      git clone https://https://github.com/JonaxPlanta/Learning-Python.git
+      git clone https://github.com/JonaxPlanta/Learning-Python.git
       ```
    
    2. Type the following command
