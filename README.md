@@ -60,7 +60,7 @@ There is the dependencies to ensure the correct running of the code:
       git clone https://github.com/JonaxPlanta/Learning-Python.git
       ```
    
-   2. Type the following command
+   2. Activate development environment
 
       ```
       python -m venv .venv
@@ -68,16 +68,18 @@ There is the dependencies to ensure the correct running of the code:
       ```
       .venv\Scripts\activate
       ```
+
+   3. Install dependencies
+      ```
+      cd Learning-Python
+      ```
       ```
       pip install -r requirements.txt
       ```
 
-   3. Run the code
+   5. Run the code to test
       ```
-      cd <project-file-path>
-      ```
-      ```
-      python file.py
+      python Application 1.py
       ```
       
    #### Application by João Flores
