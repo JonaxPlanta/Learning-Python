@@ -79,7 +79,7 @@ There is the dependencies to ensure the correct running of the code:
 
    5. Run the code to test
       ```
-      python Application 1.py
+      python "Application 1.py"
       ```
       
    #### Application by João Flores
