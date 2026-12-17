@@ -81,6 +81,8 @@ There is the dependencies to ensure the correct running of the code:
       ```
       python "Application 1.py"
       ```
+
+   ---
       
    #### Application by João Flores
    
