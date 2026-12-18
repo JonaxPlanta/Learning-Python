@@ -84,10 +84,10 @@ def selection_function():
         plt.title(f"Concentrations per second in {reactions[selection]["name"]}")
         plt.legend()
 
-        plt.show()
+        plt.show()  #Show the graphic
 
     else:
         print(f"Reaction {selection} was not found in dictionary! Select a valid reaction Index.")
         selection_function()
 
-selection_function()
+selection_function()  #Starting code...
