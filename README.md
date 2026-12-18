@@ -16,7 +16,7 @@ There is the dependencies to ensure the correct running of the code:
 ### Installing dependencies
 
 #### Python
-   1. Open **terminal**
+   1. **Open terminal**
    
       - Windows
       ```
@@ -28,7 +28,7 @@ There is the dependencies to ensure the correct running of the code:
       Ctrl + Alt + T
       ```
    
-   2. Type the following command
+   2. **Type** the following **command**
 
       - Windows
       ```
@@ -48,19 +48,19 @@ There is the dependencies to ensure the correct running of the code:
         sudo pacman -S python
         ```
 
-   3. Verify in terminal
+   3. **Verify** python
       ```
       python
       ```
 
 #### Requirements
-   1. Clone the repository in terminal
+   1. **Clone** the **repository** in terminal
    
       ```
       git clone https://github.com/JonaxPlanta/Learning-Python.git
       ```
    
-   2. Activate development environment
+   2. **Activate development environment**
 
       ```
       python -m venv .venv
@@ -69,7 +69,7 @@ There is the dependencies to ensure the correct running of the code:
       .venv\Scripts\activate
       ```
 
-   3. Install dependencies
+   3. **Install dependencies**
       ```
       cd Learning-Python
       ```
@@ -77,9 +77,15 @@ There is the dependencies to ensure the correct running of the code:
       pip install -r requirements.txt
       ```
 
-   5. Run the code to test
+   5. **Run** the code to **test**
       ```
       python "Application_1.py"
+      ```
+
+### Important
+   ##### Always **activate development environment** using
+      ```
+      .venv\Scripts\activate
       ```
 
    ---
