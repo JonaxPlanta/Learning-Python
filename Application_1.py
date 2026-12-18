@@ -27,7 +27,7 @@ print("REACTION CONCENTRATION GRAPHIC GENERATOR")
 for reaction, data in reactions.items():  #Showing to user reactions
     print(f"Reaction Index {reaction}: {data["name"]} (k = {data["constant"]})")
 
-def selection_function():
+def main():
     selection = (input("Insert the reaction Index: ")).upper().strip()  #Receiving reaction from user
 
     if selection in reactions:
@@ -38,40 +38,40 @@ def selection_function():
                 initial_concentration = float(input(f"Insert {reactions[selection]["reagent"]} concentration (mol/L): "))
 
                 if initial_concentration <= 0:
-                    print("Invalid input! Initial concentration is a positive number. eg.: 1, 1.5, 20.")
+                    print("Invalid input! Initial concentration must be a positive number.")
                     continue
                 break
 
             except ValueError:
-                print("Invalid input! Initial concentration is a positive number. eg.: 1, 1.5, 20.")
+                print("Invalid input! Initial concentration must be a number.")
                 continue
         while True:
                     try:
-                        start_interval = float(input(f"Insert first time interval in the graphic (s): "))
+                        start_time = float(input(f"Insert first point of X axis (s): "))
                                     
-                        if start_interval <= 0:
-                            print("Invalid input! First interval is a positive number. eg.: 5, 4.9, 38.")
+                        if start_time <= 0:
+                            print("Invalid input! First point must be a positive number.")
                             continue
                         break
         
                     except ValueError:
-                        print("Invalid input! First interval is a positive number. eg.: 5, 4.9, 38.")
+                        print("Invalid input! First point must be a number.")
                         continue
 
         while True:
             try:
-                end_interval = float(input(f"Insert last time interval in the graphic (s): "))
+                end_time = float(input(f"Insert last point of X axis (s): "))
                             
-                if end_interval <= start_interval:
-                    print("Invalid input! Last interval must be greater than first interval. eg.: 5, 4.9, 38.")
+                if end_time <= start_time:
+                    print("Invalid input! Last point must be greater than first point.")
                     continue
                 break
 
             except ValueError:
-                print("Invalid input! Last interval is a positive number. eg.: 5, 4.9, 38.")
+                print("Invalid input! Last interval must be a number.")
                 continue
 
-        time = np.linspace(start_interval, end_interval, 100)  #Creating a time space with 100 points between 0 and the last interval selected
+        time = np.linspace(start_time, end_time, 100)  #Creating a time space with 100 points between 0 and the last interval selected
 
         reagent_concentration = initial_concentration * np.exp(-(reactions[selection]["constant"]) * time)  #First order decay: CA = C0 * e^(-k * t) (reagents)
         product_concentration = initial_concentration - reagent_concentration  #First order decay: CB = C0 - CA
@@ -88,6 +88,6 @@ def selection_function():
 
     else:
         print(f"Reaction {selection} was not found in dictionary! Select a valid reaction Index.")
-        selection_function()
+        main()
 
-selection_function()
+main()
