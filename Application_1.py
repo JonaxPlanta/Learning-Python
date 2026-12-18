@@ -45,13 +45,25 @@ def selection_function():
             except ValueError:
                 print("Invalid input! Initial concentration is a positive number. eg.: 1, 1.5, 20.")
                 continue
+        while True:
+                    try:
+                        start_interval = float(input(f"Insert first time interval in the graphic (s): "))
+                                    
+                        if start_interval <= 0:
+                            print("Invalid input! First interval is a positive number. eg.: 5, 4.9, 38.")
+                            continue
+                        break
+        
+                    except ValueError:
+                        print("Invalid input! First interval is a positive number. eg.: 5, 4.9, 38.")
+                        continue
 
         while True:
             try:
-                last_interval = float(input(f"Insert last time interval in the graphic (s): "))
+                end_interval = float(input(f"Insert last time interval in the graphic (s): "))
                             
-                if last_interval <= 0:
-                    print("Invalid input! Last interval is a positive number. eg.: 5, 4.9, 38.")
+                if end_interval <= start_interval:
+                    print("Invalid input! Last interval must be greater than first interval. eg.: 5, 4.9, 38.")
                     continue
                 break
 
@@ -59,7 +71,7 @@ def selection_function():
                 print("Invalid input! Last interval is a positive number. eg.: 5, 4.9, 38.")
                 continue
 
-        time = np.linspace(0, last_interval, 100)  #Creating a time space with 100 points between 0 and the last interval selected
+        time = np.linspace(start_interval, end_interval, 100)  #Creating a time space with 100 points between 0 and the last interval selected
 
         reagent_concentration = initial_concentration * np.exp(-(reactions[selection]["constant"]) * time)  #First order decay: CA = C0 * e^(-k * t) (reagents)
         product_concentration = initial_concentration - reagent_concentration  #First order decay: CB = C0 - CA
