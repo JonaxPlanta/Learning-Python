@@ -84,9 +84,9 @@ There is the dependencies to ensure the correct running of the code:
 
 ### Important
    ##### Always **activate development environment** using
-      ```
-      .venv\Scripts\activate
-      ```
+   ```
+   .venv\Scripts\activate
+   ```
 
    ---
       
