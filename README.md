@@ -12,6 +12,7 @@ There is the dependencies to ensure the correct running of the code:
 | Python     | https://www.python.org/downloads/                      |
 | Numpy      | https://numpy.org/install/                             |
 | MatPlotLib | https://matplotlib.org/stable/install/index.html       |
+| Rich       | https://pypi.org/project/rich/                         |
 
 ### Installing dependencies
 
